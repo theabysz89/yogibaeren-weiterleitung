@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<!-- Forwarding page for yogibären.de (xn--yogibren-4za.de).
+     It only sends every visitor to https://yogibaeren.de, keeping the rest of the address.
+     The same file is used as 404.html, so any sub-address forwards as well. -->
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Die Yogi-Bären</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://yogibaeren.de/">
+<!-- Fallback without JavaScript: jump to the start page -->
+<meta http-equiv="refresh" content="0; url=https://yogibaeren.de/">
+<script>
+  // Keep path, query and #anchor (e.g. #abend-...) when forwarding
+  location.replace('https://yogibaeren.de' + location.pathname + location.search + location.hash);
+</script>
+</head>
+<body>
+<p>Weiter zu <a href="https://yogibaeren.de/">yogibaeren.de</a> …</p>
+</body>
+</html>
